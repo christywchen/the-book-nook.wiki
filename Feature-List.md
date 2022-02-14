@@ -27,3 +27,7 @@
 * **Edit Books**: Any user can edit information about a book in the database.
 
 * **Delete Books**: Users cannot delete books, but they can delete books suggestions that they've added to their book club's book list.
+
+# Additional Feature: Book Voting
+
+* Users can vote for books in their book club's book list to move it up their reading list.
