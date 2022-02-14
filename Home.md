@@ -1,3 +1,5 @@
+# The Book Nook
+
 An application for hosting book club discussions. Users can create book clubs, join book clubs of their own, and add books to their book club's reading list.
 
 ## [Feature List](https://github.com/christywchen/the-book-nook/wiki/Feature-List)
