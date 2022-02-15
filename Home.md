@@ -26,6 +26,10 @@ Routes that return HTML pages where users can create book clubs, join book clubs
 
 They will take get post requests from the user and use them to create fetch requests to the API.
 
+## [Redux State Sample](https://github.com/christywchen/the-book-nook/wiki/Redux-State-Sample)
+
+An example of how state is stored on the frontend.
+
 ## [Wireframes](https://github.com/christywchen/the-book-nook/wiki/Wireframes)
 
 Routes that return HTML pages where users can create book clubs, join book clubs, and interact with them.
