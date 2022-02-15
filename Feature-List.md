@@ -7,7 +7,7 @@
 # Key Feature: Book Clubs
 
 * **Book Club Creation**: A user can create a book club and add information about its name, capacity, and a short description.
-  * When a user creates a book club, two chatrooms are automatically opened for that club: General Chat and Spoilers Chat. 
+  * When a user creates a book club, two chatrooms are automatically instantiated for that club: General Chat and Spoilers Chat. 
 
 * **View & Join Book Clubs**: Users can see a list of book clubs that they can join.
   * Users who join the book club are automatically added to the chatrooms and can start chatting in the room.
