@@ -19,8 +19,8 @@
                 "created_at": "2022-02-15 10:06:47.86762"
             },
             2: {
-                "username": "demouser",
-                "first_name": "Demo",
+                "username": "testuser",
+                "first_name": "Test",
                 "created_at": "2022-02-15 10:06:47.86762"
             }
         }
