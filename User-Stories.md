@@ -51,7 +51,7 @@ As a logged in user, I want to be able to view books, add and update books, and 
 
 * **Deleting Books from Book Clubs**: I cannot delete a book from the site, but I can delete the one's I've suggested to my book club's book list.
 
-# Book Voting
+## Additional Feature: Book Voting
 
 * For any book club that I am a part of, I want to be able to vote for a book to move it up my book's reading list priority. 
   * This way, my fellow book club members and I can democratically choose the next book for us to read.
