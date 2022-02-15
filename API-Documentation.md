@@ -13,6 +13,7 @@ Users can create and join book clubs. When users create book clubs, the api rout
 GET /api/book-clubs/
 GET /api/book-clubs/:id
 POST /api/book-clubs
+POST /api/book-clubs/:id
 PATCH /api/book-clubs/:id
 DELETE /api/book-clubs/:id
 ```
