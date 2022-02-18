@@ -24,12 +24,17 @@ DELETE /api/book-clubs/:id/users/:id
 ```
 
 ## /books
-Users can create books and edit them. Users can add books to their book club's reading list and delete them.
+Users can create books and edit them. Users can add books to their book club's reading list and delete them from the book club. Users can also see a book club's book list.
+
 ```
 GET /api/books
 GET /api/books/:id
 POST /api/books
-POST /api/books/:id/book-club/:id
 PATCH /api/books/:id
-DELETE /api/books/:id/book-club/:id
+```
+
+```
+GET /api/book-clubs/:id/books
+POST /api/book-clubs/:id/books/:id
+DELETE /api/book-clubs/:id/books/:id
 ```
