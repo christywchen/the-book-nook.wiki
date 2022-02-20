@@ -52,7 +52,7 @@ As a logged in user, I want to be able to add books to my book club's reading li
 * **Deleting Books from Book Clubs**: If I am the book club's creator or the member who added the book, I want to be able to delete a book from our reading list.
   * That way, books can be removed if the user changes their mind about the book suggestion, or if the admin decides to clean up the book's reading list by removing books.
 
-## Additional Feature: Book Voting
+## Additional Features:
 * **Books**: As a logged in user, I want to be able to add new books to the site's database. I want to be able to see the book I've added as well as all other books in an organized fashion on the site. I also want to be able to update a book's information if it looks incorrect or out of date.
 * **Book Club Membership**: As a logged in user, I want to be able to join and leave book clubs.
 * **Book Voting**: For any book club that I am a part of, I want to be able to vote for a book to move it up my book's reading list priority. 
