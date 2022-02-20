@@ -27,7 +27,7 @@
 
 * **Delete Books**: The book club creator or the member who suggested the book can remove a book from the book club's reading list.
 
-# Additional Features: Books, Book Club Membership, Book Voting
+# Additional Features:
 
 * **Books**: Users can add new books to the database, browse a list of books in the database, and edit information about the book.
 * **Book Club Membership**: Users can join and leave book clubs.
