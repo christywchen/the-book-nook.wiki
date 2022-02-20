@@ -7,7 +7,7 @@ GET /api/users/:userId/book-clubs
 ```
 
 ## /book-clubs
-Users can create and join book clubs. When users create book clubs, the api route leverages the chatroom table to create chatrooms for the book club.
+Users can create and join book clubs. When users create book clubs, the api route leverages the chatroom table to create chatrooms for the book club. Users can also add and remove books from the reading lists of book clubs they belong to.
 
 ```
 GET /api/book-clubs/
@@ -18,23 +18,24 @@ DELETE /api/book-clubs/:id
 ```
 
 ```
+GET /api/book-clubs/:id/books
+POST /api/book-clubs/:id/books/:id
+PATCH /api/book-clubs/:id/books/:id
+DELETE /api/book-clubs/:id/books/:id
+```
+
+```
 GET /api/book-clubs/:id/users
 POST /api/book-clubs/:id/users/:id
 DELETE /api/book-clubs/:id/users/:id
 ```
 
 ## /books
-Users can create books and edit them. Users can add books to their book club's reading list and delete them from the book club. Users can also see a book club's book list.
+Users can get a list of all books in the database, create new books, and edit book records.
 
 ```
 GET /api/books
 GET /api/books/:id
 POST /api/books
 PATCH /api/books/:id
-```
-
-```
-GET /api/book-clubs/:id/books
-POST /api/book-clubs/:id/books/:id
-DELETE /api/book-clubs/:id/books/:id
 ```
