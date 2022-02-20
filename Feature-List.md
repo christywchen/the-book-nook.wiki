@@ -9,7 +9,7 @@
 * **Book Club Creation**: A user can create a book club and add information about its name, capacity, and a short description.
   * When a user creates a book club, two chatrooms are automatically instantiated for that club: General Chat and Spoilers Chat. 
 
-* **View & Join Book Clubs**: Users can see a list of book clubs that they can join.
+* **View Book Clubs**: Users can see a list of book clubs that they can join.
   * Users who join the book club are automatically added to the chatrooms and can start chatting in the room.
 
 * **Update Book Clubs**: Book club creators can update information about their book club after creating it.
@@ -17,17 +17,18 @@
 * **Delete Book Clubs**: Book club creators can delete their book club
   * When a book club is deleted, it will also remove book club members, book club chatrooms, chatroom messages, and book club books.
 
-# Key Feature: Books
+# Key Feature: Book Club Books
 
-* **Book Creation**: A user can add a book to the database.
+* **Book Club Book Creation**: A user can browse books in the database and add them to the reading list of any book club they are a part of. Book club book status is automatically set at _Upcoming_.
 
-* **View Books & Add Books to Book Club**: Users can browse a list of books in the database.
-  * Users who have joined a book club can add books as suggestions for their book club's book list.
+* **View Book Club Books**: Users can go to their dashboard and click on one of their book clubs to see which books have been added to their book club's reading list.
 
-* **Edit Books**: Any user can edit information about a book in the database.
+* **Edit Book Club Books**: The book club creator can update the status of a book on their reading list. They can change book status between _Upcoming_, _Reading_, and _Read_.
 
-* **Delete Books**: Users cannot delete books, but they can delete books suggestions that they've added to their book club's book list.
+* **Delete Books**: The book club creator or the member who suggested the book can remove a book from the book club's reading list.
 
-# Additional Feature: Book Voting
+# Additional Features: 
 
-* Users can vote for books in their book club's book list to move it up their reading list.
+* **Books**: Users can add new books to the database, browse a list of books in the database, and edit information about the book.
+* **Book Club Membership**: Users can join and leave book clubs.
+* Book Voting: Users can vote for books in their book club's book list so that the book club creator can see which book should be read next.
