@@ -37,21 +37,23 @@ As a logged in user, I want to be able to join a book club or create a book club
   * When I click the delete button, I will get a confirmation popup that verifies whether or not I want to delete it, as it is not reversible.
   * Once I've deleted the book club, information such as its member list, book list, chatrooms, and chatroom messages will all be deleted.
 
-## Key Feature: Books
-As a logged in user, I want to be able to view books, add and update books, and add books to my book club's book list.
+## Key Feature: Book Club Books
+As a logged in user, I want to be able to add books to my book club's reading list, see what other books are already on the list, update the book's read status, and delete the book from my book club.
 
-* **Creating Books:** If a book I want to add to my book club's book list doesn't already exist, I want to be able to add it to the site's database. I can add information such as a title, author, language, publication year, and description.
-  * Once I've added a book, it is available for all users to see and add to their book clubs.
+* **Adding Books to Book Clubs:** I want to browse the site's database and find books to suggest to my book club.
+  * I can go to a book's details page and select the book club I want to add the book to. I also want to see if it is already on my book club's reading list.
+  * I can also add a book to the site database if the book I want to add to my book club's book list doesn't already exist. Once I've added a book, it is available for all users to see and add to their book clubs.
 
-* **Viewing Books & Add Books to Book Club**: I can browse a list of existing books in a database, view its details, and click on a dropdown where I can see a list of book clubs I've joined. From here, I can choose which book club's book list I want to add the book to.
-  * The book club will have a separate list that shows books on its reading list. A link to this will be available from the book club's page.
+* ** Viewing Book Club Books:** On my user dashboard, I can select a book club I am a part of and see which books have been added to my book club's reading list.
 
-* **Updating Books**: I or any other user on the site can update a book's information.
-  * That way, anyone can fix any incorrect information.
+* **Updating Book Club Books**: If I am the book club's creator, I want to be able to update the book's read status if my book club has read it or is reading it.
+  * That way, not just anyone can mess with our reading list status.
 
-* **Deleting Books from Book Clubs**: I cannot delete a book from the site, but I can delete the one's I've suggested to my book club's book list.
+* **Deleting Books from Book Clubs**: If I am the book club's creator or the member who added the book, I want to be able to delete a book from our reading list.
+  * That way, books can be removed if the user changes their mind about the book suggestion, or if the admin decides to clean up the book's reading list by removing books.
 
 ## Additional Feature: Book Voting
-
-* For any book club that I am a part of, I want to be able to vote for a book to move it up my book's reading list priority. 
+* **Books**: As a logged in user, I want to be able to add new books to the site's database. I want to be able to see the book I've added as well as all other books in an organized fashion on the site. I also want to be able to update a book's information if it looks incorrect or out of date.
+* **Book Club Membership**: As a logged in user, I want to be able to join and leave book clubs.
+* **Book Voting**: For any book club that I am a part of, I want to be able to vote for a book to move it up my book's reading list priority. 
   * This way, my fellow book club members and I can democratically choose the next book for us to read.
