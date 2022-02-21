@@ -31,6 +31,9 @@
 
 * **Books**: Creation, Viewing, Updating
   * Users can add new books to the database, browse a list of books in the database, and edit information about the book.
-* **Book Club Membership**: Creation, Viewing, Updating
+* **Book Club Membership**: Creation, Viewing, Deleting
   * Users can join and leave book clubs.
-* **Book Voting**: Users can vote for books in their book club's book list so that the book club creator can see which book should be read next.
+
+# Planned Features:
+* **Book Voting**: Creation, Viewing, Deleting
+  * Users can vote for books in their book club's book list so that the book club creator can see which book should be read next.
