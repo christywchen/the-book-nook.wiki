@@ -46,8 +46,8 @@ As a logged in user, I want to be able to add books to my book club's reading li
 
 * ** Viewing Book Club Books:** On my user dashboard, I can select a book club I am a part of and see which books have been added to my book club's reading list.
 
-* **Updating Book Club Books**: If I am the book club's creator, I want to be able to update the book's read status if my book club has read it or is reading it.
-  * That way, not just anyone can mess with our reading list status.
+* **Updating Book Club Books**: As a member of the book club, I want to be able to update the book's read status if my book club has read it or is reading it.
+  * That way, I can help contribute to the book club's upkeep.
 
 * **Deleting Books from Book Clubs**: If I am the book club's creator or the member who added the book, I want to be able to delete a book from our reading list.
   * That way, books can be removed if the user changes their mind about the book suggestion, or if the admin decides to clean up the book's reading list by removing books.
