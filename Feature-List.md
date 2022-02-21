@@ -23,7 +23,7 @@
 
 * **View Book Club Books**: Users can go to their dashboard and click on one of their book clubs to see which books have been added to their book club's reading list.
 
-* **Edit Book Club Books**: The book club creator can update the status of a book on their reading list. They can change book status between _Upcoming_, _Reading_, and _Read_.
+* **Edit Book Club Books**: Any member can update the status of a book on the book club's reading list. They can change book status between _Upcoming_, _Reading_, and _Read_.
 
 * **Delete Books**: The book club creator or the member who suggested the book can remove a book from the book club's reading list.
 
