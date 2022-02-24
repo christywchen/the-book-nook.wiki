@@ -44,7 +44,7 @@ As a logged in user, I want to be able to add books to my book club's reading li
   * I can go to a book's details page and select the book club I want to add the book to. I also want to see if it is already on my book club's reading list.
   * I can also add a book to the site database if the book I want to add to my book club's book list doesn't already exist. Once I've added a book, it is available for all users to see and add to their book clubs.
 
-* ** Viewing Book Club Books:** On my user dashboard, I can select a book club I am a part of and see which books have been added to my book club's reading list.
+* **Viewing Book Club Books:** On my user dashboard, I can select a book club I am a part of and see which books have been added to my book club's reading list.
 
 * **Updating Book Club Books**: As a member of the book club, I want to be able to update the book's read status if my book club has read it or is reading it.
   * That way, I can help contribute to the book club's upkeep.
