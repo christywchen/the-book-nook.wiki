@@ -30,7 +30,7 @@
 # Additional Features:
 
 * **Books**: Creation, Viewing, Updating
-  * Users can add new books to the database, browse a list of books in the database, and edit information about the book.
+  * Users can add new books to the database, browse a list of books in the database, and edit book information.
 * **Book Club Membership**: Creation, Viewing, Deleting
   * Users can join and leave book clubs.
 * **Book Search**: Users can search for books based on title or author. 
