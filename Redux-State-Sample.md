@@ -2,234 +2,187 @@
 {
     session: {
         user: {
-            "id": 1,
-            "username": "demouser",
-            "email": "demo@test.com",
-            "is_online": true,
-            "created_at": "2022-02-15 10:06:47.86762",
-            "updated_at": "2022-02-15 10:06:47.86762"
+            created_at: 'Tue, 15 Mar 2022 15:51:05 GMT',
+            dob: null,
+            email: 'demo@demo.io',
+            first_name: 'Demo',
+            id: 1,
+            is_online: true,
+            last_name: 'User',
+            updated_at: 'Tue, 15 Mar 2022 15:51:05 GMT',
+            username: 'demo'
         }
     },
     user: {
         byId: {
-            1: {
-                "username": "demouser",
-                "first_name": "Demo",
-                "last_name": "User",
-                "is_online": true,
-                "created_at": "2022-02-15 10:06:47.86762"
+            '1': {
+                created_at: 'Tue, 15 Mar 2022 15:51:05 GMT',
+                dob: null,
+                email: 'demo@demo.io',
+                first_name: 'Demo',
+                id: 1,
+                is_online: true,
+                last_name: 'User',
+                updated_at: 'Tue, 15 Mar 2022 15:51:05 GMT',
+                username: 'demo'
             },
-            2: {
-                "username": "testuser",
-                "first_name": "Test",
-                "created_at": "2022-02-15 10:06:47.86762"
-            }
+            '2': {
+                created_at: 'Tue, 15 Mar 2022 15:51:05 GMT',
+                dob: null,
+                email: 'jenna@jenna.io',
+                first_name: 'Jenna',
+                id: 2,
+                is_online: false,
+                last_name: 'Lee',
+                updated_at: 'Tue, 15 Mar 2022 15:51:05 GMT',
+                username: 'jenna'
+            },
         },
-        allUserIds: [1, 2]
+        allUserIds: [1, 2],
     },
     bookClub: {
         byId: {
-            1: {   
-                "id": 1,
-                "name": "The Quarantine Club",
-                "description": "The socially distanced book club.",
-                "host_id": 1,
-                "capacity": 5,
-                "public": true,
-                "created_at": "2022-02-15 10:06:47.86762",
-                "updated_at": "2022-02-15 10:06:47.86762"
+            '1': {
+                capacity: 5,
+                created_at: 'Tue, 15 Mar 2022 15:51:08 GMT',
+                description: 'Just a group of people reading during quarantine.',
+                host_id: 1,
+                id: 1,
+                image_name: null,
+                image_url: 'https://i.imgur.com/LjA4Krb.jpg',
+                is_public: true,
+                name: 'The Quarantine Club',
+                updated_at: 'Tue, 15 Mar 2022 15:51:08 GMT'
             },
-            2: {
-                "id": 2,
-                "name": "The Quarantine Club",
-                "description": "The socially distanced book club.",
-                "host_id": 1,
-                "capacity": 5,
-                "public": true,
-                "created_at": "2022-02-15 10:06:47.86762",
-                "updated_at": "2022-02-15 10:06:47.86762"
-            }
-        },
-        allIds: [1, 2]
+            '2': {
+                capacity: 8,
+                created_at: 'Tue, 15 Mar 2022 15:51:08 GMT',
+                description: 'For anyone who enjoys reading plays and watching musicals.',
+                host_id: 1,
+                id: 2,
+                image_name: null,
+                image_url: 'https://i.imgur.com/uYtirr6.jpg',
+                is_public: true,
+                name: 'Westside Stories',
+                updated_at: 'Tue, 15 Mar 2022 15:51:08 GMT'
+            },
+        allIds: [1, 2],
     },
     bookClubMember: {
         userMembershipsByClubId: {
-            1: {
-                "id": 1,
-                "book_club_id": 1,
-                "user_id": 1,
-                "created_at": "2022-02-15 10:06:47.86762",
-                "updated_at": "2022-02-15 10:06:47.86762"
+            '1': {
+                book_club_id: 1,
+                created_at: 'Tue, 15 Mar 2022 15:51:08 GMT',
+                id: 3,
+                updated_at: 'Tue, 15 Mar 2022 15:51:08 GMT',
+                user_id: 1
             },
-            2: {
-                "id": 2,
-                "book_club_id": 2,
-                "user_id": 1,
-                "created_at": "2022-02-15 10:06:47.86762",
-                "updated_at": "2022-02-15 10:06:47.86762"
+            '2': {
+                book_club_id: 1,
+                created_at: 'Tue, 15 Mar 2022 15:51:08 GMT',
+                id: 2,
+                updated_at: 'Tue, 15 Mar 2022 15:51:08 GMT',
+                user_id: 2
             },
-            3: {
-                "id": 3,
-                "book_club_id": 1,
-                "user_id": 2,
-                "created_at": "2022-02-15 10:06:47.86762",
-                "updated_at": "2022-02-15 10:06:47.86762"
-            }
-        },
-        allMembershipsByClubId: {
-            4: {
-                "id": 1,
-                "book_club_id": 1,
-                "user_id": 1,
-                "created_at": "2022-02-15 10:06:47.86762",
-                "updated_at": "2022-02-15 10:06:47.86762"
-            },
-            5: {
-                "id": 2,
-                "book_club_id": 2,
-                "user_id": 1,
-                "created_at": "2022-02-15 10:06:47.86762",
-                "updated_at": "2022-02-15 10:06:47.86762"
-            },
-            6: {
-                "id": 3,
-                "book_club_id": 1,
-                "user_id": 2,
-                "created_at": "2022-02-15 10:06:47.86762",
-                "updated_at": "2022-02-15 10:06:47.86762"
-            }
         },
     },
     book: {
         byId: {
-            1: {
-                "id": 1,
-                "title": "House of Leaves",
-                "author": "Mark Z. Danielewski",
-                "synopsis": null,
-                "image_url": "https://i.imgur.com/LmUrKNJ.jpg",
-                "isbn13": "9780385603102",
-                "original_title": null,
-                "language": "English",
-                "publication_year": 2000,
-                "pages": 710,
-                "created_at": "2022-02-15 10:06:47.86762",
-                "updated_at": "2022-02-15 10:06:47.86762"
+            '1': {
+                author: 'Jean-Dominique Bauby',
+                created_at: 'Tue, 15 Mar 2022 15:51:08 GMT',
+                id: 1,
+                image_name: null,
+                image_url: 'https://i.imgur.com/wpX1lf4.jpg',
+                isbn13: '9780375701214',
+                language: 'English',
+                original_title: 'Le Scaphandre et le Papillon',
+                pages: 132,
+                publication_year: 1998,
+                synopsis: 'A memoir by journalist Jean-Dominique Bauby. It describes his life before and after a massive stroke left him with locked-in syndrome.',
+                title: 'The Diving Bell and the Butterfly',
+                updated_at: 'Tue, 15 Mar 2022 15:51:08 GMT'
             },
-            2: {
-                "id": 2,
-                "title": "The Principles of Uncertainty",
-                "author": "Maira Kalman",
-                "synopsis": null,
-                "image_url": "https://i.imgur.com/LLGsLuq.jpg",
-                "isbn13": "9781594201349",
-                "original_title": null,
-                "language": "English",
-                "publication_year": 2007,
-                "pages": 336,
-                "created_at": "2022-02-15 10:06:47.86762",
-                "updated_at": "2022-02-15 10:06:47.86762"
-            }
+            '2': {
+                author: 'Janet Fitch',
+                created_at: 'Tue, 15 Mar 2022 15:51:08 GMT',
+                id: 2,
+                image_name: null,
+                image_url: 'https://i.imgur.com/oEKA2PT.jpg',
+                isbn13: '9780316182546',
+                language: 'English',
+                original_title: null,
+                pages: 446,
+                publication_year: 2001,
+                synopsis: 'Everywhere hailed as a novel of rare beauty and power, White Oleander tells the unforgettable story of Ingrid, a brilliant poet imprisoned for murder, and her daughter, Astrid, whose odyssey through a series of Los Angeles foster homes--each its own universe, with its own laws, its own dangers, its own hard lessons to be learned--becomes a redeeming and surprising journey of self-discovery.',
+                title: 'White Oleander',
+                updated_at: 'Tue, 15 Mar 2022 15:51:08 GMT'
+            },
         },
-        allIds: [1, 2]
+        allIds: [1, 2],
     },
     bookClubBook: {
         byId: {
-            1: {
-                "id": 2,
-                "book_club_id": 1,
-                "book_id": 1,
-                "added_by_id": 1,
-                "status": 2,
-                "created_at": "2022-02-15 10:06:47.86762",
-                "updated_at": "2022-02-15 10:06:47.86762"
+            '1': {
+                added_by_id: 1,
+                book_club_id: 1,
+                book_id: 2,
+                created_at: 'Tue, 15 Mar 2022 15:51:08 GMT',
+                id: 1,
+                status: 1,
+                updated_at: 'Tue, 15 Mar 2022 15:51:08 GMT'
             },
-            2: {
-                "id": 2,
-                "book_club_id": 1,
-                "book_id": 2,
-                "added_by_id": 1,
-                "status": 1,
-                "created_at": "2022-02-15 10:06:47.86762",
-                "updated_at": "2022-02-15 10:06:47.86762"
-            }
-        }
+            '2': {
+                added_by_id: 1,
+                book_club_id: 1,
+                book_id: 1,
+                created_at: 'Tue, 15 Mar 2022 15:51:08 GMT',
+                id: 2,
+                status: 2,
+                updated_at: 'Tue, 15 Mar 2022 15:51:08 GMT'
+            },
+        },
     },
     bookClubChatroom: {
         byId: {
-            1: {
-                "id": 1,
-                "name": "General",
-                "description": "General discussions. No spoilers!",
-                "book_club_id": 1,
-                "created_at": "2022-02-15 10:06:47.86762",
-                "updated_at": "2022-02-15 10:06:47.86762"
+            '1': {
+                book_club_id: 1,
+                created_at: 'Tue, 15 Mar 2022 15:51:08 GMT',
+                description: null,
+                id: 21,
+                name: 'General',
+                created_at: 'Tue, 15 Mar 2022 15:51:08 GMT',
             },
-            2: {
-                "id": 2,
-                "name": "Spoilers",
-                "description": "Talk about spoilers here.",
-                "book_club_id": 1,
-                "created_at": "2022-02-15 10:06:47.86762",
-                "updated_at": "2022-02-15 10:06:47.86762"
+            '2': {
+                book_club_id: 1,
+                created_at: 'Tue, 15 Mar 2022 15:51:08 GMT',
+                description: null,
+                id: 22,
+                name: 'Spoilers',
+                created_at: 'Tue, 15 Mar 2022 15:51:08 GMT',
             },
-            3: {
-                "id": 3,
-                "name": "General",
-                "description": "General discussions. No spoilers!",
-                "book_club_id": 2,
-                "created_at": "2022-02-15 10:06:47.86762",
-                "updated_at": "2022-02-15 10:06:47.86762"
-            },
-            4: {
-                "id": 4,
-                "name": Spoilers,
-                "description": "Talk about spoilers here.",
-                "book_club_id": 2,
-                "created_at": "2022-02-15 10:06:47.86762",
-                "updated_at": "2022-02-15 10:06:47.86762"
-            }
         },
-        allIds: [1, 2, 3, 4]
     },
     chatroomMessage: {
         byChatroomId: {
-            1: {
-                1: {
-                    "id": 1,
-                    "body": "Hello there.",
-                    "user_id": 1,
-                    "chatroom_id": 1,
-                    "created_at": "2022-02-15 10:06:47.86762",
-                    "updated_at": "2022-02-15 10:06:47.86762"
-                },
-                2: {
-                "id": 2,
-                "body": "Nice to meet you!",
-                "user_id": 2,
-                "chatroom_id": 1,
-                "created_at": "2022-02-15 10:06:47.86762",
-                "updated_at": "2022-02-15 10:06:47.86762"
+        '1': {
+            '1': {
+                body: 'Hello there',
+                chatroom_id: 1,
+                updated_at: 'Wed, 16 Mar 2022 16:43:03 GMT'
+                id: 1,
+                updated_at: 'Wed, 16 Mar 2022 16:43:03 GMT'
+                user_id: 1
             },
-            2: {
-                3: {
-                "id": 3,
-                "body": "Did you read the latest chapter yet?",
-                "user_id": 1,
-                "chatroom_id": 2,
-                "created_at": "2022-02-15 10:06:47.86762",
-                "updated_at": "2022-02-15 10:06:47.86762"
-                },
-                4: {
-                    "id": 3,
-                    "body": "Not yet!",
-                    "user_id": 2,
-                    "chatroom_id": 2,
-                    "created_at": "2022-02-15 10:06:47.86762",
-                    "updated_at": "2022-02-15 10:06:47.86762"
-                }
-            }
-        }
-    }
+            '2': {
+                body: 'No spoilers please.',
+                chatroom_id: 1,
+                updated_at: 'Wed, 16 Mar 2022 16:43:03 GMT'
+                id: 2,
+                updated_at: 'Wed, 16 Mar 2022 16:43:03 GMT'
+                user_id: 2
+            },
+        },
+    },
 }
 ```
