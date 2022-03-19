@@ -35,7 +35,7 @@
   * Users can join and leave book clubs.
 * **Book Search**: Users can search for books based on title or author. 
   * Search bar displays query results as users input text as well as an option to see the results page.
-* **Image Uploading**: Users can upload images for book clubs or books via AWS S3 bucket.
+* **Image Uploading**: Users can upload or replacem images for book clubs or books via AWS S3 bucket.
   * Users can see on the edit form the file name of the photo that is currently being used.
 
 # Planned Features:
